@@ -1,4 +1,5 @@
 // Round schedule (UTC): R1 2026-12-14T00:01, R2 2026-12-15T00:01, final 2026-12-16T00:01.
+// Final slot: fresh Dec 14 ETF outflow data, expiry pinned under the put strike.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
